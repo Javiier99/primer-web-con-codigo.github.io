@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/deskops.css">
+    <link rel="stylesheet" href="../css/tablet.css">
+</head>
+<body>
+
+    <!-- Header of the page web -->
+    <header class="header">
+        <p class="header__logo"> <a href="../index.html">Blog<span class="header__logo--span">decafé</span></a></p>
+        <nav class="header__nav">
+            <ul class="header__nav__ul">
+                <li><a href="../pages/about.html">Nosotros</a></li>
+                <li><a href="../pages/course.html">Curso</a></li>
+                <li class="menu-active"><a href="../pages/contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1 class="hero__h1">Blog de café con consejos y cursos</h1>
+        <p class="hero__p">Aprende de los expertos con las mejores recetas y consejos</p>
+    </section>
+
+    <!-- Body of the web -->
+    <main class="main">
+        <h2 class="main__h2">Contacto</h2>
+        <div class="main__contact-page">
+            <img class="main__individual-post--img" src="../img/contacto.jpg" alt="">
+            <form action="" class="main__form">
+                <div class="main__form__individual-block">
+                  <label class="main__form__individual-block--label" for="text">Nombre</label>
+                  <input class="main__form__individual-block--input" type="text" placeholder="Escribe tu nombre" id="text">  
+                </div>
+                <div class="main__form__individual-block">
+                  <label class="main__form__individual-block--label" for="email">Email</label>
+                  <input class="main__form__individual-block--input" type="email" placeholder="Escribe tu email" id="email">  
+                </div>
+                <div class="main__form__individual-block">
+                  <label class="main__form__individual-block--label" for="text-area">Mensaje</label>
+                  <textarea class="main__form__individual-block--input main__form__individual-block--textarea" name="text-area" id="text-area" placeholder="Cuentanos que necesitas"></textarea> 
+                </div>
+                <div class="main__form--button">
+                <input class="button button-primary" type="submit" value="Enviar el mensaje">
+                </div>
+            </form>
+        </div>
+    </main>
+    <!-- Footer of the page web -->
+
+    <footer class="footer">
+        <p class="header__logo"> <a href="../index.html">Blog<span class="header__logo--span">decafé</span></a></p>
+        <nav class="header__nav">
+            <ul class="header__nav__ul .header__nav__ul__computer">
+                <li><a href="../pages/about.html">Nosotros</a></li>
+                <li><a href="../pages/course.html">Curso</a></li>
+                <li class="menu-active"><a href="../pages/contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+
+    <!-- JavaScrits -->
+    <script src="./js/modernirz.js"></script>
+</body>
+</html>

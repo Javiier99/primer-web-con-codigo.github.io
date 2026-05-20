@@ -1,0 +1,90 @@
+@media (min-width: 450px) and (max-width: 800px) {
+    
+    /* Globals Elements */
+    button{
+        width: auto;
+        margin-bottom: 0;
+    }
+
+    /* Header */
+
+    .header{
+        width: 70%;
+    }
+
+    /* Logo */
+    .header__logo a{
+        font-size: 2.5rem;
+    }
+
+    /* Menu */
+
+    .header__nav__ul a{
+        font-size: 2rem;
+        color: var(--colors-white);
+    }
+
+    /* Content Hero */
+
+
+
+    /* Start web */
+
+    /* Start Content Home page */
+    .main__home{
+        flex-direction: row;
+        gap: 3rem;
+        align-items: start;
+    }
+
+    .main__course--h2{
+        text-align: start;
+    }
+
+    /* End Content Home page */
+
+    /* Start About Page */
+
+    .main__about__section{
+        width: 70%;
+    }
+
+    /* End About Page */
+
+    /* Start course page*/
+
+    .main__page-course{
+        gap: 3rem;
+        width: 60%;
+        margin: 0 auto;
+        text-align: start;
+        margin-bottom: 3rem;
+    }
+
+    /* End course page*/
+
+    /* Start article page */
+
+    .main__page-article{
+        width: 80%;
+    }
+
+    /* End article page */
+
+    /* Start contact page */
+
+    .main__contact-page{
+        
+    }
+
+    /* End contact page */
+
+
+
+
+
+
+
+
+
+}

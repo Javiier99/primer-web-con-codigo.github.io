@@ -1,0 +1,147 @@
+@media (min-width: 800px) {
+
+    /* Globals Elements */
+    .button{
+        width: 20rem;
+        margin-bottom: 0;
+    }
+
+    /* Header */
+
+    .header{
+        width: 70%;
+    }
+
+    /* Logo */
+    .header__logo a{
+        font-size: 5rem;
+    }
+
+    /* Menu */
+
+    .header__nav__ul a{
+        font-size: 2rem;
+        color: var(--colors-white);
+    }
+
+    /* Content Hero */
+
+    /* Start web */
+
+    /* Start Content Home page */
+
+    .main__home{
+        flex-direction: row;
+        gap: 3rem;
+        align-items: start;
+        width: 60%;
+    }
+
+    .main--h2{
+        text-align: start;
+    }
+
+    .main__individual-post{
+        align-items: start;
+        text-align: start;
+    }
+
+    .main__course--h2{
+        text-align: start;
+    }
+
+    .main__course__individual{
+        align-items: start;
+    }
+
+    /* End home page */
+
+    /* Start About Page */
+
+    .main__about{
+        width: 100%;
+    }
+
+    .main__about__section{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 1;
+        width: 60%;
+        align-items: center;
+        gap: 3rem;
+        text-align: justify;
+    }
+
+    .main__about__section--img{
+        margin: 0;
+    }
+
+    /* End About Page */
+
+    /* Start course page*/
+
+    .main__page-course{
+        display: flex;
+        gap: 3rem;
+        width: 60%;
+        margin: 0 auto;
+        text-align: start;
+        margin-bottom: 3rem;
+    }
+
+    .main__individual-post--img-width{
+        width: 40%;
+    }
+
+    .main__page-course__individual-course{
+        width: 60%;
+    }
+
+    /* End course page*/
+
+    /* Start article page */
+
+    .main__page-article{
+        width: 60%;
+        text-align: start;
+    }
+
+    /* End article page */
+
+    /* Start contact page */
+
+    .main__contact-page{
+        width: 60%;
+    }
+
+    .main__form{
+        font-size: 1.5rem;
+    }
+
+    .main__form__individual-block{
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .main__form__individual-block--label{
+        grid-column: 1/2;
+    }
+
+    .main__form__individual-block--input{
+        grid-column: 2 / 7;
+    }
+
+    /* End contact page */
+
+
+
+
+
+
+
+
+
+
+
+
+}
